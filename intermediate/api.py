@@ -1,8 +1,9 @@
 # Api
 
 import requests
-
+import json
 base_url = "https://pokeapi.co/api/v2/"
+file_name = "file.json"
 
 def get_pokemon_info(name):
     url = f"{base_url}/pokemon/{pokemon_name}"
@@ -15,9 +16,14 @@ def get_pokemon_info(name):
     else:
         print(f"Failed to retrieve data {response.status_code}")
 
-pokemon_name = "pikachu"
+pokemon_name = "charizard"
 
 pokemon_info = get_pokemon_info(pokemon_name)
 
 if pokemon_info:
-    print(f"Pokemon: {pokemon_info["name"]}")
+    try:
+        with open(file_name, "w") as file:
+            json.dump(pokemon_info, file)
+            print("File Created.")
+    except Exception:
+        print("Something Went Wrong.")
