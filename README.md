@@ -23,7 +23,7 @@
 
 - [collection.py](intermediate/collection.py), I'm learning about collections in Python. **date(13:00 11/18/2026)**
 - [dictionary.py](intermediate/dictionary.py), I'm learning about dictionaries in Python. **date(13:15 11/18/2026)**
-- [random.py](intermediate/random.py), I'm learning about random numbers in Python. **date(09:04 11/19/2026)**
+- [randomLesson.py](intermediate/randomLesson.py), I'm learning about random numbers in Python. **date(09:04 11/19/2026)**
 - [functions.py](intermediate/functions.py), I'm learning about functions in Python. **date(09:03 11/19/2026)**
 - [defaultArgs.py](intermediate/defaultArgs.py), I'm learning about default arguments in Python. **date(09:46 11/19/2026)**
 - [keyWordsArgs.py](intermediate/keyWordsArgs.py), I'm learning about keyword arguments in Python. **date(10:01 11/19/2026)**
@@ -39,8 +39,14 @@
 - [exception.py](intermediate/exception.py) I'm learning about exception in Python. **date(09:26 11/25/2026)**
 - [fileDetection.py](intermediate/fileDetection.py) I'm learning about file detection in Python. **date(10:50 11/25/2026)** 
 - [fileWriting.py](intermediate/fileWriting.py) I'm learning about file writing in Python. **date(11:13 11/25/2026)**
-- [fileReading.py](intermediate/fileReading.py) I'm learning about file reading in Python **(10:24 11/26/2026)**
-- [dateTime.py](intermediate/dateTime.py) I'm learning about date time in Python. **(11:22 11/26/2026)**
+- [fileReading.py](intermediate/fileReading.py) I'm learning about file reading in Python **date(10:24 11/26/2026)**
+- [dateTime.py](intermediate/dateTime.py) I'm learning about date time in Python. **date(11:22 11/26/2026)**
+- [multiThreading.py](intermediate/multiThreading.py) I'm learning about multi threading in Python. **date(10:40 11/30/2026)**
+- [api.py](intermediate/api.py) I'm learning how to connect to an API using Python. **date(11:11 11/30/2026)**
+
+[PyQt5 GUI](pyqt5)
+- [intro.py](pyqt5/intro.py) I'm learning about PyQt5 in Python. **date(12:22 11/30/2026)**
+
 [Object Oriented Programming](oop)
 
 - [introduction.py](oop/introduction.py), Introduction to Object-Oriented Programming. **date(10:22 11/23/2026)**
