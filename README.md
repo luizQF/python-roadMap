@@ -27,7 +27,7 @@
 - [functions.py](intermediate/functions.py), I'm learning about functions in Python. **date(09:03 11/19/2026)**
 - [defaultArgs.py](intermediate/defaultArgs.py), I'm learning about default arguments in Python. **date(09:46 11/19/2026)**
 - [keyWordsArgs.py](intermediate/keyWordsArgs.py), I'm learning about keyword arguments in Python. **date(10:01 11/19/2026)**
-- [argsKwargs.py](intermediate/argsKwargs.py)(intermediate/keyWordsArgs.py), I'm learning about `*args` & `**kwargs` in Python. **date(10:13 11/19/2026)**
+- [argsKwargs.py](intermediate/argsKwargs.py), I'm learning about `*args` & `**kwargs` in Python. **date(10:13 11/19/2026)**
 - [iterable.py](intermediate/iterables.py), I'm learning about iterables in Python. **date(10:30 11/21/2026)**
 - [membershipOp.py](intermediate/membershipOp.py), I'm learning about membership operators in Python. **date(10:30 11/21/2026)**
 - [listComprehension.py](intermediate/listComprehension.py), I'm learning about list comprehension in Python. **date(11:09 11/21/2026)**
