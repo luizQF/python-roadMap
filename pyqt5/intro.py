@@ -7,6 +7,7 @@ from PyQt5.QtGui import *
 class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
+        self.label1 = QLabel("#1", self)
         self.button = QPushButton("Click Me", self)
         self.setWindowTitle("First Pop Up")
         self.setGeometry(300, 100, 700, 500) #x, y, width, height (cordinates, size)
@@ -34,19 +35,19 @@ class MainWindow(QMainWindow):
         central_widget = QWidget()
         self.setCentralWidget(central_widget)
 
-        label1 = QLabel("#1", self)
+        
         label2 = QLabel("#2", self)
         label3 = QLabel("#3", self)
         label4 = QLabel("#4", self)
 
-        label1.setStyleSheet("background-color: red;")
+        self.label1.setStyleSheet("background-color: red;")
         label2.setStyleSheet("background-color: green;")
         label3.setStyleSheet("background-color: blue;")
         label4.setStyleSheet("background-color: yellow;")
 
         vbox = QGridLayout() # vertical align. QHBoxLayout horizontal align, QVBoxLayout vertical align, QGridLayout grid align
 
-        vbox.addWidget(label1, 0, 0) # row and column position
+        vbox.addWidget(self.label1, 0, 0) # row and column position
         vbox.addWidget(label2, 0, 2)
         vbox.addWidget(label3, 1, 0)
         vbox.addWidget(label4, 1, 1)
@@ -59,7 +60,7 @@ class MainWindow(QMainWindow):
         vbox.addWidget(self.button, 0, 1) # row, column, row span, column span
         self.button.clicked.connect(self.on_click)
     def on_click(self):
-        print("Button clicked")
+        self.label1.setText("botao clicado")
 def main():
     app = QApplication(sys.argv)
     window = MainWindow()
