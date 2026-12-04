@@ -46,6 +46,7 @@
 
 [PyQt5 GUI](pyqt5)
 - [intro.py](pyqt5/intro.py) I'm learning about PyQt5 in Python. **date(12:22 11/30/2026)**
+- [labels.py](pyqt5/labels.py) I'm learning about labels in Python. **date(13:32 11/30/2026)**
 
 [Object Oriented Programming](oop)
 

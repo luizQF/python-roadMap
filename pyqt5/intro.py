@@ -13,16 +13,8 @@ class MainWindow(QMainWindow):
         self.setGeometry(300, 100, 700, 500) #x, y, width, height (cordinates, size)
         self.setWindowIcon(QIcon("icon.jpeg"))
         self.initUI()
-        # label
-
-        # label = QLabel("Hello World.", self)
-        # label.setFont(QFont("Arial", 30)) # font size
-        # label.setGeometry(100, 100, 500, 100) # container size
-        # label.setStyleSheet("color: blue;"
-                 #           "background: black;")
-        #Align -> Top, Bottom, VCenter(vertically center), Right, HCenter(horizontally center), Left
-        # label.setAlignment(Qt.AlignHCenter | Qt.AlignTop) # CENTER TOP
-
+       
+        
         # Image
         # label = QLabel(self)
         # label.setGeometry(self.width() - label.width(), self.height() - label.height(), 250, 250) # container size, check how to set the image size
