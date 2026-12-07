@@ -15,12 +15,7 @@ class MainWindow(QMainWindow):
         self.initUI()
        
         
-        # Image
-        # label = QLabel(self)
-        # label.setGeometry(self.width() - label.width(), self.height() - label.height(), 250, 250) # container size, check how to set the image size
-        # pixmap = QPixmap("icon.jpeg")
-        # label.setPixmap(pixmap)
-        # label.setScaledContents(True)
+    
 
         # layout manager
     def initUI(self):
