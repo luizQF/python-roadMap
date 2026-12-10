@@ -41,13 +41,6 @@ class MainWindow(QMainWindow):
 
         central_widget.setLayout(vbox)
 
-        # button
-
-        self.button.setGeometry(300, 400, 100, 50)
-        vbox.addWidget(self.button, 0, 1) # row, column, row span, column span
-        self.button.clicked.connect(self.on_click)
-    def on_click(self):
-        self.label1.setText("botao clicado")
 def main():
     app = QApplication(sys.argv)
     window = MainWindow()
