@@ -7,8 +7,6 @@ from PyQt5.QtGui import *
 class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
-        self.label1 = QLabel("#1", self)
-        self.button = QPushButton("Click Me", self)
         self.setWindowTitle("First Pop Up")
         self.setGeometry(300, 100, 700, 500) #x, y, width, height (cordinates, size)
         self.setWindowIcon(QIcon("icon.jpeg"))
